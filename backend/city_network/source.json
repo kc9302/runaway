@@ -1,0 +1,14 @@
+{
+  "source": "https://download.bbbike.org/osm/bbbike/Seoul/Seoul.osm.pbf",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0; extract: BBBike.org",
+  "bounds": [
+    37.41,
+    126.75,
+    37.715,
+    127.19
+  ],
+  "cell_degrees": 0.02,
+  "edge_count": 913161,
+  "cells": 368,
+  "prepared": "2026-12-17T05:07:38.335Z"
+}
